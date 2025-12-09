@@ -1,0 +1,9 @@
+Page 2: of continuous representations z = (z1, ..., zn). Given z, the decoder then generates an output sequence (y1, ..., ym) of symbols one element at a time. At each step the model is auto-regressive
+Page 4: Attention(Q, K, V ) = softmax(QKT
+Page 5: MultiHead(Q, K, V ) = Concat(head1, ..., headh)W O
+Page 5: where headi = Attention(QW Q
+Page 5: dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality.
+Page 5: FFN(x) = max(0, xW1 + b1)W2 + b2 (2)
+Page 6: PE(pos,2i) = sin(pos/100002i/dmodel)
+Page 6: PE(pos,2i+1) = cos(pos/100002i/dmodel)
+Page 7: considerably, to O(k · n · d + n · d2). Even with k = n, however, the complexity of a separable
