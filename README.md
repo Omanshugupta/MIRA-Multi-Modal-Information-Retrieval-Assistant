@@ -52,7 +52,7 @@ MIRA is a multi-modal Retrieval-Augmented Generation (RAG) system for PDFs. It e
 ## Setup
 1) Clone
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Omanshugupta/MIRA-Multi-Modal-Information-Retrieval-Assistant.git
 cd MIRA-Multi-Modal-Information-Retrieval-Assistant
 ```
 
@@ -100,6 +100,4 @@ Open: http://localhost:8000
 - Optional Gemini fallback if `Gemini_Api` is provided
 - Outputs (`output_images/`, `output_tables/`, `output_formulas/`) are git-ignored
 
-## License
-MIT
 
